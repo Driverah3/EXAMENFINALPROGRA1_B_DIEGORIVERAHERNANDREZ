@@ -1,0 +1,5 @@
+Firulais|Perro|5|Juan Pérez|25.5
+Misu|Gato|3|María López|4.2
+Conejito|Conejo|2|Pedro García|1.8
+Rex|Perro|7|Carlos López|30.0
+Luna|Gato|4|Ana Martínez|3.5
